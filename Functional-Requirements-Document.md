@@ -20,7 +20,7 @@
 |17|A user should be able to view details about a product|High|None|
 |18|A manager should be able to edit details about a product|High|None|
 |19|A user should be able to logout of their account|High|None|
-|20|A User should be able to return products|High|None|
+|20|A User should be able to return products with a cashier|High|None|
 |21|A User should be able to request curbside pickup|Med|None|
 |22|A User should be able to edit shipping information|High|None|
 |23|A User should be able to review a product|Med|None|
