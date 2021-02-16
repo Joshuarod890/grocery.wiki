@@ -31,5 +31,11 @@
 |28|A User should be able to sort items|High|None|
 |29|A User should be able to change password|High|None|
 |30|A User should be able to recover account|High|None|
+|31|A User should be able to shop groceries|High|None|
+|32|A User should be able to view price|High|None|
+|33|A User should be able to verify their age with casheir|High|None|
+|34|A User should be able to show ID to casheir|High|None|
+|35|A User should be able to show a passport to casheir|High|None|
+
 
                  
